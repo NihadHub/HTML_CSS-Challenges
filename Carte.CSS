@@ -1,0 +1,25 @@
+
+body{
+    margin: 0;
+    display: grid;
+    place-items: center;
+    height: 100vh;
+    font-family: sans-serif;
+    background-color: #f3f4f6;
+}
+.container{
+    background-color: #e8c5e1;
+    padding: 30px;
+    width: 320px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 1);
+}
+.container button{
+    background: #d362a9;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}

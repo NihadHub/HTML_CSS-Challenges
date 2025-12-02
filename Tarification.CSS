@@ -1,0 +1,55 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    height: 100vh;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.9rem;
+    background-color: rgb(250, 245, 245);
+    border-radius: 0.2rem;
+
+}
+table{
+    border : 1px solid;
+    border-collapse: collapse ;
+    box-shadow: 0 5px 10px rgb(142, 140, 140) ;
+    background-color: white;
+    text-align: left;
+    overflow: hidden;
+}
+thead{
+    box-shadow: 0 5px 10px rgb(198, 196, 196) ;
+}
+th{
+    padding: 1rem 2rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1rem;
+    font-size: 0.7rem;
+    font-weight: 900;
+}
+td{
+    padding: 1rem 2rem ;
+
+}
+#prix1{
+    border-radius: 50px;
+    background-color: rgb(241, 184, 223);
+    padding:  20px;
+    text-align: center;
+ 
+
+}
+#prix2{
+       border-radius: 50px;
+    background-color: rgb(63, 241, 241);
+    padding:  20px;
+    text-align: center; 
+    
+}
+#prix3{
+    border-radius: 50px;
+    background-color: rgb(155, 234, 228);
+    padding: 20px;
+    text-align: center;
+     
+}
